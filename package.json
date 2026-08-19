@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "words": "node scripts/build-words.mjs",
+    "selftest": "tsc selftest.ts --outDir .selftest --module commonjs --target es2020 --moduleResolution node --skipLibCheck --esModuleInterop && node .selftest/selftest.js"
   },
   "dependencies": {
     "next": "16.3.1",
